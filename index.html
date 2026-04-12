@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Todo Card</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <main class="container">
+        <article class="todo-card" data-testid="test-todo-card">
+            <header class="todo-header">
+                <div class="todo-badges">
+                    <span class="badge priority-high" data-testid="test-todo-priority">High</span>
+                    <span class="badge status-pending" data-testid="test-todo-status">Pending</span>
+                </div>
+                <div class="todo-actions">
+                    <button class="btn-icon" data-testid="test-todo-edit-button" aria-label="Edit task">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                            <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+                        </svg>
+                    </button>
+                    <button class="btn-icon btn-danger" data-testid="test-todo-delete-button" aria-label="Delete task">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="3 6 5 6 21 6"></polyline>
+                            <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2">
+                            </path>
+                        </svg>
+                    </button>
+                </div>
+            </header>
+
+            <div class="todo-body">
+                <h2 class="todo-title" data-testid="test-todo-title">Implement Authentication</h2>
+                <p class="todo-description" data-testid="test-todo-description">
+                    Set up OAuth 2.0 flow using Google and GitHub providers. Ensure that JWT tokens are stored securely
+                    in HTTP-only cookies.
+                </p>
+            </div>
+
+            <div class="todo-meta">
+                <div class="meta-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                    </svg>
+                    <time datetime="2026-04-20T12:00:00" data-testid="test-todo-due-date">Due Apr 20, 2026</time>
+                </div>
+                <div class="meta-item time-remaining" data-testid="test-todo-time-remaining">
+                    Calculating time remaining...
+                </div>
+            </div>
+
+            <ul class="todo-tags" data-testid="test-todo-tags">
+                <li class="tag" data-testid="test-todo-tag-security">security</li>
+                <li class="tag" data-testid="test-todo-tag-backend">backend</li>
+                <li class="tag" data-testid="test-todo-tag-sprint">sprint</li>
+            </ul>
+
+            <footer class="todo-footer">
+                <label class="todo-toggle">
+                    <input type="checkbox" id="complete-toggle" data-testid="test-todo-complete-toggle">
+                    <span class="toggle-control"></span>
+                    <span class="toggle-label">Mark as Complete</span>
+                </label>
+            </footer>
+        </article>
+    </main>
+    <script src="./script.js"></script>
+</body>
+
+</html>
